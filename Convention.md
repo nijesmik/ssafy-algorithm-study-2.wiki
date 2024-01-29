@@ -1,6 +1,6 @@
 # 🤝 Convention
 
-1. 폴더 및 파일 구조
+## 1. 폴더 및 파일 구조
 
    1. 각자 본인의 `username`에 해당하는 폴더를 생성합니다. 이 폴더 안에서 자신의 모든 파일을 관리합니다.
 
@@ -31,7 +31,7 @@
              └── 팰린드롬.java
      ```
 
-2. Commit
+## 2. Commit
 
    ```
    <tag>(<week>): <problem_name>
@@ -53,7 +53,7 @@
       | 🚚 chore    | move or rename resources, maintain |
       | 🔀 merge    | merge                              |
 
-3. PR
+## 3. PR
 
    ```
    [<week>] <user_name> PR
